@@ -1,0 +1,82 @@
+{
+  "manifest_version": 3,
+  "name": "Horizon Companion Theme - Warm Paper",
+  "version": "1.0.0",
+  "description": "Static Microsoft Edge companion browser chrome theme matched to the Horizon Minimal New Tab Warm Paper (light) preset.",
+  "theme": {
+    "colors": {
+      "frame": [
+        221,
+        215,
+        203
+      ],
+      "frame_inactive": [
+        227,
+        221,
+        209
+      ],
+      "toolbar": [
+        235,
+        229,
+        217
+      ],
+      "toolbar_button_icon": [
+        56,
+        50,
+        42
+      ],
+      "tab_text": [
+        38,
+        34,
+        28
+      ],
+      "tab_background_text": [
+        78,
+        70,
+        59
+      ],
+      "tab_background_text_inactive": [
+        92,
+        83,
+        70
+      ],
+      "bookmark_text": [
+        78,
+        70,
+        59
+      ],
+      "omnibox_background": [
+        241,
+        236,
+        226
+      ],
+      "omnibox_text": [
+        38,
+        34,
+        28
+      ],
+      "ntp_background": [
+        235,
+        229,
+        217
+      ],
+      "ntp_text": [
+        38,
+        34,
+        28
+      ]
+    },
+    "tints": {
+      "buttons": [
+        0.111,
+        0.22,
+        0.24
+      ],
+      "background_tab": [
+        -1,
+        0.5,
+        0.5
+      ]
+    }
+  }
+}

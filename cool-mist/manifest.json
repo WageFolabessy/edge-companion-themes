@@ -1,0 +1,82 @@
+{
+  "manifest_version": 3,
+  "name": "Horizon Companion Theme - Cool Mist",
+  "version": "1.0.0",
+  "description": "Static Microsoft Edge companion browser chrome theme matched to the Horizon Minimal New Tab Cool Mist (light) preset.",
+  "theme": {
+    "colors": {
+      "frame": [
+        213,
+        220,
+        225
+      ],
+      "frame_inactive": [
+        219,
+        226,
+        231
+      ],
+      "toolbar": [
+        227,
+        234,
+        239
+      ],
+      "toolbar_button_icon": [
+        44,
+        56,
+        68
+      ],
+      "tab_text": [
+        29,
+        38,
+        48
+      ],
+      "tab_background_text": [
+        63,
+        77,
+        92
+      ],
+      "tab_background_text_inactive": [
+        76,
+        91,
+        108
+      ],
+      "bookmark_text": [
+        63,
+        77,
+        92
+      ],
+      "omnibox_background": [
+        236,
+        240,
+        244
+      ],
+      "omnibox_text": [
+        29,
+        38,
+        48
+      ],
+      "ntp_background": [
+        227,
+        234,
+        239
+      ],
+      "ntp_text": [
+        29,
+        38,
+        48
+      ]
+    },
+    "tints": {
+      "buttons": [
+        0.569,
+        0.22,
+        0.24
+      ],
+      "background_tab": [
+        -1,
+        0.5,
+        0.5
+      ]
+    }
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "manifest_version": 3,
+  "name": "Horizon Companion Theme - Deep Fjord",
+  "version": "1.0.0",
+  "description": "Static Microsoft Edge companion browser chrome theme matched to the Horizon Minimal New Tab Deep Fjord (dark) preset.",
+  "theme": {
+    "colors": {
+      "frame": [
+        17,
+        28,
+        32
+      ],
+      "frame_inactive": [
+        20,
+        31,
+        35
+      ],
+      "toolbar": [
+        23,
+        34,
+        38
+      ],
+      "toolbar_button_icon": [
+        214,
+        225,
+        229
+      ],
+      "tab_text": [
+        232,
+        240,
+        242
+      ],
+      "tab_background_text": [
+        181,
+        198,
+        204
+      ],
+      "tab_background_text_inactive": [
+        142,
+        165,
+        174
+      ],
+      "bookmark_text": [
+        181,
+        198,
+        204
+      ],
+      "omnibox_background": [
+        35,
+        50,
+        56
+      ],
+      "omnibox_text": [
+        232,
+        240,
+        242
+      ],
+      "ntp_background": [
+        23,
+        34,
+        38
+      ],
+      "ntp_text": [
+        232,
+        240,
+        242
+      ]
+    },
+    "tints": {
+      "buttons": [
+        0.544,
+        0.16,
+        0.86
+      ],
+      "background_tab": [
+        -1,
+        0.5,
+        0.5
+      ]
+    }
+  }
+}

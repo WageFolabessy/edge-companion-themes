@@ -1,0 +1,82 @@
+{
+  "manifest_version": 3,
+  "name": "Horizon Companion Theme - Deep Moss",
+  "version": "1.0.0",
+  "description": "Static Microsoft Edge companion browser chrome theme matched to the Horizon Minimal New Tab Deep Moss (dark) preset.",
+  "theme": {
+    "colors": {
+      "frame": [
+        18,
+        27,
+        22
+      ],
+      "frame_inactive": [
+        21,
+        30,
+        25
+      ],
+      "toolbar": [
+        24,
+        33,
+        28
+      ],
+      "toolbar_button_icon": [
+        216,
+        225,
+        217
+      ],
+      "tab_text": [
+        233,
+        239,
+        233
+      ],
+      "tab_background_text": [
+        184,
+        199,
+        188
+      ],
+      "tab_background_text_inactive": [
+        145,
+        166,
+        152
+      ],
+      "bookmark_text": [
+        184,
+        199,
+        188
+      ],
+      "omnibox_background": [
+        36,
+        49,
+        41
+      ],
+      "omnibox_text": [
+        233,
+        239,
+        233
+      ],
+      "ntp_background": [
+        24,
+        33,
+        28
+      ],
+      "ntp_text": [
+        233,
+        239,
+        233
+      ]
+    },
+    "tints": {
+      "buttons": [
+        0.407,
+        0.16,
+        0.86
+      ],
+      "background_tab": [
+        -1,
+        0.5,
+        0.5
+      ]
+    }
+  }
+}

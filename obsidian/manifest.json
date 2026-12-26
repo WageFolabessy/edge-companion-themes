@@ -1,0 +1,82 @@
+{
+  "manifest_version": 3,
+  "name": "Horizon Companion Theme - Warm Charcoal",
+  "version": "1.0.0",
+  "description": "Static Microsoft Edge companion browser chrome theme matched to the Horizon Minimal New Tab Warm Charcoal (dark) preset.",
+  "theme": {
+    "colors": {
+      "frame": [
+        23,
+        22,
+        20
+      ],
+      "frame_inactive": [
+        26,
+        25,
+        23
+      ],
+      "toolbar": [
+        29,
+        28,
+        26
+      ],
+      "toolbar_button_icon": [
+        222,
+        218,
+        210
+      ],
+      "tab_text": [
+        237,
+        234,
+        228
+      ],
+      "tab_background_text": [
+        194,
+        188,
+        178
+      ],
+      "tab_background_text_inactive": [
+        154,
+        147,
+        137
+      ],
+      "bookmark_text": [
+        194,
+        188,
+        178
+      ],
+      "omnibox_background": [
+        43,
+        40,
+        37
+      ],
+      "omnibox_text": [
+        237,
+        234,
+        228
+      ],
+      "ntp_background": [
+        29,
+        28,
+        26
+      ],
+      "ntp_text": [
+        237,
+        234,
+        228
+      ]
+    },
+    "tints": {
+      "buttons": [
+        0.111,
+        0.16,
+        0.86
+      ],
+      "background_tab": [
+        -1,
+        0.5,
+        0.5
+      ]
+    }
+  }
+}

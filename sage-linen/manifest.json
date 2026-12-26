@@ -1,0 +1,82 @@
+{
+  "manifest_version": 3,
+  "name": "Horizon Companion Theme - Sage Linen",
+  "version": "1.0.0",
+  "description": "Static Microsoft Edge companion browser chrome theme matched to the Horizon Minimal New Tab Sage Linen (light) preset.",
+  "theme": {
+    "colors": {
+      "frame": [
+        213,
+        220,
+        214
+      ],
+      "frame_inactive": [
+        219,
+        226,
+        220
+      ],
+      "toolbar": [
+        227,
+        234,
+        228
+      ],
+      "toolbar_button_icon": [
+        45,
+        60,
+        50
+      ],
+      "tab_text": [
+        30,
+        42,
+        34
+      ],
+      "tab_background_text": [
+        63,
+        81,
+        69
+      ],
+      "tab_background_text_inactive": [
+        74,
+        94,
+        81
+      ],
+      "bookmark_text": [
+        63,
+        81,
+        69
+      ],
+      "omnibox_background": [
+        235,
+        240,
+        235
+      ],
+      "omnibox_text": [
+        30,
+        42,
+        34
+      ],
+      "ntp_background": [
+        227,
+        234,
+        228
+      ],
+      "ntp_text": [
+        30,
+        42,
+        34
+      ]
+    },
+    "tints": {
+      "buttons": [
+        0.357,
+        0.22,
+        0.24
+      ],
+      "background_tab": [
+        -1,
+        0.5,
+        0.5
+      ]
+    }
+  }
+}

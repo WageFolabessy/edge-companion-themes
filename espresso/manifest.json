@@ -1,0 +1,82 @@
+{
+  "manifest_version": 3,
+  "name": "Horizon Companion Theme - Roast Espresso",
+  "version": "1.0.0",
+  "description": "Static Microsoft Edge companion browser chrome theme matched to the Horizon Minimal New Tab Roast Espresso (dark) preset.",
+  "theme": {
+    "colors": {
+      "frame": [
+        28,
+        20,
+        17
+      ],
+      "frame_inactive": [
+        31,
+        23,
+        20
+      ],
+      "toolbar": [
+        34,
+        26,
+        23
+      ],
+      "toolbar_button_icon": [
+        225,
+        217,
+        208
+      ],
+      "tab_text": [
+        239,
+        233,
+        226
+      ],
+      "tab_background_text": [
+        199,
+        186,
+        176
+      ],
+      "tab_background_text_inactive": [
+        161,
+        145,
+        133
+      ],
+      "bookmark_text": [
+        199,
+        186,
+        176
+      ],
+      "omnibox_background": [
+        47,
+        38,
+        33
+      ],
+      "omnibox_text": [
+        239,
+        233,
+        226
+      ],
+      "ntp_background": [
+        34,
+        26,
+        23
+      ],
+      "ntp_text": [
+        239,
+        233,
+        226
+      ]
+    },
+    "tints": {
+      "buttons": [
+        0.045,
+        0.16,
+        0.86
+      ],
+      "background_tab": [
+        -1,
+        0.5,
+        0.5
+      ]
+    }
+  }
+}

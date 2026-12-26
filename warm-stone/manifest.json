@@ -1,0 +1,82 @@
+{
+  "manifest_version": 3,
+  "name": "Horizon Companion Theme - Warm Stone",
+  "version": "1.0.0",
+  "description": "Static Microsoft Edge companion browser chrome theme matched to the Horizon Minimal New Tab Warm Stone (light) preset.",
+  "theme": {
+    "colors": {
+      "frame": [
+        219,
+        215,
+        210
+      ],
+      "frame_inactive": [
+        225,
+        221,
+        216
+      ],
+      "toolbar": [
+        233,
+        229,
+        224
+      ],
+      "toolbar_button_icon": [
+        55,
+        52,
+        48
+      ],
+      "tab_text": [
+        37,
+        35,
+        32
+      ],
+      "tab_background_text": [
+        76,
+        72,
+        67
+      ],
+      "tab_background_text_inactive": [
+        89,
+        84,
+        78
+      ],
+      "bookmark_text": [
+        76,
+        72,
+        67
+      ],
+      "omnibox_background": [
+        239,
+        236,
+        232
+      ],
+      "omnibox_text": [
+        37,
+        35,
+        32
+      ],
+      "ntp_background": [
+        233,
+        229,
+        224
+      ],
+      "ntp_text": [
+        37,
+        35,
+        32
+      ]
+    },
+    "tints": {
+      "buttons": [
+        0.093,
+        0.22,
+        0.24
+      ],
+      "background_tab": [
+        -1,
+        0.5,
+        0.5
+      ]
+    }
+  }
+}

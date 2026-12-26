@@ -1,0 +1,82 @@
+{
+  "manifest_version": 3,
+  "name": "Horizon Companion Theme - Midnight Slate",
+  "version": "1.0.0",
+  "description": "Static Microsoft Edge companion browser chrome theme matched to the Horizon Minimal New Tab Midnight Slate (dark) preset.",
+  "theme": {
+    "colors": {
+      "frame": [
+        19,
+        27,
+        37
+      ],
+      "frame_inactive": [
+        22,
+        30,
+        40
+      ],
+      "toolbar": [
+        25,
+        33,
+        43
+      ],
+      "toolbar_button_icon": [
+        216,
+        224,
+        233
+      ],
+      "tab_text": [
+        234,
+        239,
+        245
+      ],
+      "tab_background_text": [
+        184,
+        196,
+        210
+      ],
+      "tab_background_text_inactive": [
+        145,
+        161,
+        180
+      ],
+      "bookmark_text": [
+        184,
+        196,
+        210
+      ],
+      "omnibox_background": [
+        38,
+        48,
+        61
+      ],
+      "omnibox_text": [
+        234,
+        239,
+        245
+      ],
+      "ntp_background": [
+        25,
+        33,
+        43
+      ],
+      "ntp_text": [
+        234,
+        239,
+        245
+      ]
+    },
+    "tints": {
+      "buttons": [
+        0.593,
+        0.16,
+        0.86
+      ],
+      "background_tab": [
+        -1,
+        0.5,
+        0.5
+      ]
+    }
+  }
+}
